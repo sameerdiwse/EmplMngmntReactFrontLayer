@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 
 export default function EmployeesList() {
 	const [employees, saveEmployees] = useState([]);
-
+	//using useEffect hook to fetch the data through spring boot api on page load only.
 	useEffect(() => {
 		axios
 			.get("http://localhost:8080/getAllEmp")
